@@ -37,7 +37,7 @@
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.1",
-    "msw": "3.0.8",
+    "msw": "3.0.9",
     "npm-check-updates": "23.1.1",
     "prettier": "3.10.2",
     "sass": "1.108.2",
