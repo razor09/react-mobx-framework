@@ -9,7 +9,7 @@
     "generate": "tsx tools/generate",
     "format": "prettier --write .",
     "fetch": "rm -rf node_modules && npm clean-install",
-    "update": "ncu --upgrade && rm -rf node_modules package-lock.json && npm install"
+    "update": "ncu --upgrade --reject sass && rm -rf node_modules package-lock.json && npm install"
   },
   "prettier": {
     "printWidth": 150,
