@@ -8,8 +8,7 @@
     "preview": "vite preview",
     "generate": "tsx tools/generate",
     "format": "prettier --write .",
-    "fetch": "rm -rf node_modules && npm clean-install",
-    "update": "ncu --upgrade && rm -rf node_modules && npm install"
+    "update": "ncu --upgrade && npm install"
   },
   "prettier": {
     "printWidth": 150,

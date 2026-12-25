@@ -1,7 +1,7 @@
 # Installation and development launch
 
 ```sh
-npm run fetch
+npm clean-install
 ```
 
 ```sh
